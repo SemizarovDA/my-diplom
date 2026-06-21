@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# CatBoost
+catboost_info/
+
+# Datasets
+*.csv
+
+# Large files
+*.zip
+*.png
+vieboni.py
+# System
+.DS_Store
+Thumbs.db
